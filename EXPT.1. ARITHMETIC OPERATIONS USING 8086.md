@@ -225,8 +225,7 @@ END
 
 #### Manual Calculations
 
-![Uploading WhatsApp Image 2026-02-09 at 11.47.19 AM.jpeg…]()
-
+<img width="1600" height="1573" alt="image" src="https://github.com/user-attachments/assets/78bcd50a-651e-4c08-a162-89d68b017287" />
 
 ---
 ## OUTPUT FROM MASM SOFTWARE
