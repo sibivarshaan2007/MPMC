@@ -176,6 +176,7 @@ GND  ---| GND                |
 ---
 
 ## Expected Output
+<img width="878" height="727" alt="WhatsApp Image 2026-11-18 at 11 44 39 AM" src="https://github.com/user-attachments/assets/8ecbaced-5ace-46f4-9e1b-03f28346cb76" />
 
 ### Low Water Level
 
@@ -225,4 +226,4 @@ The ADC value, percentage, and water-level status are transmitted through **USAR
 
 ## Result
 
-Thus, the **Water Level Indicator using STM32 Nucleo-L031K6** was designed and implemented successfully. The water level was measured using the ADC and displayed as **LOW, MEDIUM, or HIGH** on the Wokwi Serial Monitor.
+Thus, the **Water Level Indicator using STM32 Nucleo-L031K6** was designed and implemented successfully. The water level was measured using the ADC and displayed as **LOW, MEDIUM, or HIGH** on the Wokwi Serial Monitor
