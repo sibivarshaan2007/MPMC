@@ -132,6 +132,7 @@ void main(void)
 |---|---:|---:|---|
 | Released | LOW | LOW | OFF |
 | Pressed | HIGH | HIGH | ON |
+<img width="991" height="897" alt="image" src="https://github.com/user-attachments/assets/ceee907b-c6e4-4f9b-87ad-c94a2e386c5a" />
 
 ## Applications
 
